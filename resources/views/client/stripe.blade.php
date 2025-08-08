@@ -1,0 +1,46 @@
+@extends('client.layouts.master')
+@section('title')
+    Registration - {{ config('app.name') }}
+@endsection
+@section('content')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script> 
+function creditCardValidation(creditCradNum)
+{
+var regEx = /^5[1-5][0-9]{14}$|^2(?:2(?:2[1-9]|[3-9][0-9])|[3-6][0-9][0-9]|7(?:[01][0-9]|20))[0-9]{12}$/;
+   if(creditCradNum.value.match(regEx))
+     {
+      return true;
+     }
+   else
+     {
+     alert("Please enter a valid credit card number.");
+     return false;
+     }
+}    
+function checkDigit(event) {
+    var code = (event.which) ? event.which : event.keyCode;
+
+    if ((code < 48 || code > 57) && (code > 31)) {
+        return false;
+    }
+
+    return true;
+}
+</script> 
+</head>
+<body>
+<div class="mail">
+<h2>JavaScript Credit Card Number Validation</h2>
+<form name="form1" action="#"> 
+Credit Number: <input type='text' name='creditCradNum' maxlength="16" size="16" onkeypress="return checkDigit(event)">/></br></br>
+<input type="submit" name="submit" value="Submit" 
+onclick="creditCardValidation(document.form1.creditCradNum)"/>
+</form>
+</div>
+</body>
+</html>
+
+@endsection

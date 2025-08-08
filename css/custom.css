@@ -1,0 +1,143 @@
+.tab-price {
+    border: 3px solid #f5f5f5;
+    background: none !important;
+}
+
+.tab-price h2 {
+    color: #1a1a1a !important;
+    font-size: 42px;
+    font-style: unset !important;
+    font-weight: 800;
+    line-height: 47px;
+    margin-bottom: 8px !important;
+}
+
+.tab-price h6 {
+    font: inherit !important;
+}
+
+.tab-price h4 {
+    color: #8c52ff;
+}
+
+.tab-btn {
+    display: flex;
+    width: 250px;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #8c52ff;
+    padding: 15px;
+    border-radius: 30px;
+    text-align: center;
+    background: #8c52ff;
+}
+
+.tab-btn a {
+    color: #ffffff;
+}
+
+.new-slide-3 {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url("../img/online-counselling-w.jpg") !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+
+}
+
+.job-field span {
+    color: #ffffff;
+}
+
+.tab_que h2 {
+    font-weight: bold;
+}
+
+.tab_pro {
+    background: #f5f5f5;
+    width: 200px;
+}
+
+.tab_pro h2 {
+    color: #8c52ff !important;
+    font-size: 18px;
+
+}
+
+.tab_price h2 {
+    font-size: 34px;
+    text-align: center;
+}
+
+.tab_price span {
+    color: #a6a6a6;
+    text-align: center;
+}
+
+.tab-price h4 {
+    color: #57b35b;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.tab_price_list > li p{
+    font-size: 15px !important;
+
+}
+
+.tab_price_list > li > i{
+    font-size: 18px;
+}
+
+.tab_p {
+    font-size: 12px;
+}
+
+.nav_work > li {
+    color: #ffffff;
+    padding-top: 5px;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 10px !important;
+}
+
+.nav_work > li i {
+    color: #8c52ff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tab-hover a:hover {
+    color: #8c52ff !important;
+    font-weight: bold;
+}
+
+.book_ho a:hover {
+    background: #8c52ff !important;
+    color: #ffffff;
+    border: none;
+}
+
+.pur-col {
+    color: #8c52ff !important;
+}
+
+.login-social a.li-login {
+    color: #0A66C2;
+    border-color: #0A66C2;
+}
+
+.login-social a.li-login:hover {
+    background: #0A66C2;
+    border-color: #0A66C2;
+    color: #ffffff;
+}
+
+.login-social a.in-login {
+    color: #C13584;
+    border-color: #C13584;
+}
+
+.login-social a.in-login:hover {
+    background: #C13584;
+    border-color: #C13584;
+    color: #ffffff;
+}
